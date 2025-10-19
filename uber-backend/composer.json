@@ -1,0 +1,8 @@
+{
+    "name": "uber-clone/backend",
+    "description": "Backend API para app de transporte",
+    "require": {
+        "php": ">=8.0",
+        "firebase/php-jwt": "^6.0"
+    }
+}
